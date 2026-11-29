@@ -11,7 +11,7 @@ subtitle: "Every element the workshops use, rendered with the theme"
 
 ## A section heading
 
-Body text in Montserrat at 16 px. A sentence with a [link to the DSS site](https://www.iq.harvard.edu/data-science-services), some `inline code`, and a second sentence long enough to wrap so the line height can be judged. Another paragraph follows.
+Body text uses Literata at 22px with 1.55× line spacing. A sentence with a [link to the DSS site](https://www.iq.harvard.edu/data-science-services), some `inline code`, and a second sentence long enough to wrap so the line height can be judged. Another paragraph follows.
 
 Another paragraph, with a footnote-free claim and nothing else to it.
 
