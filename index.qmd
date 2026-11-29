@@ -2,7 +2,7 @@
 title: "DSS theme"
 ---
 
-A Quarto extension carrying the look of IQSS Data Science Services: Questrial headings, Montserrat text, the IQSS blue and orange, the DSS wordmark in the navbar, the standard links, the footer. It exists so that the workshops site, the beginner's guides, and any future DSS page share one look from one place.
+A Quarto extension carrying the look of IQSS Data Science Services: Source Sans 3 headings, Literata body text, JetBrains Mono code, the DSS wordmark in the navbar, the standard links, the footer. It exists so that the workshops site, the beginner's guides, and any future DSS page share one look from one place.
 
 ## Install
 
@@ -36,7 +36,7 @@ See the [sample page](sample.qmd) for how headings, callouts, code, and tables c
 
 ## Light and dark
 
-Both, from the same tokens: `dss-dark.scss` re-declares the colors on a blue-biased dark ground. The menu at the right of the navbar offers Light, Dark, and System; a choice is remembered by the browser, and System follows the operating system, live. The wordmark has a dark variant.
+Both, from the same tokens: `dss-dark.scss` re-declares the colors on a Graphite background. The menu at the right of the navbar offers Light, Dark, and System; a choice is remembered by the browser, and System follows the operating system, live. The wordmark has a dark variant.
 
 ## Widths
 
@@ -44,4 +44,4 @@ The navbar, the footer, and the page grid (sidebar, body, margin) sit on the tra
 
 ## Source of the tokens
 
-The colors and fonts are the training index's (`theme.scss` in `IQSS/dss-training`), which took them from the IQSS site. Change them there first, then here; bump `version` in `_extension.yml` so consumers can `quarto update`.
+The extension defines the shared typography and colors in `dss.scss` and `dss-dark.scss`. Sites can update their installed copy with `quarto update IQSS/dss-theme`.
