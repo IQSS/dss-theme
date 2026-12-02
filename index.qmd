@@ -2,7 +2,7 @@
 title: "DSS theme"
 ---
 
-A Quarto extension carrying the look of IQSS Data Science Services: Source Sans 3 headings, Literata body text, JetBrains Mono code, the DSS wordmark in the navbar, the standard links, the footer. It exists so that the workshops site, the beginner's guides, and any future DSS page share one look from one place.
+A Quarto extension carrying the look of IQSS Data Science Services: Lora headings, Source Sans 3 body text, JetBrains Mono code, the DSS wordmark in the navbar, the standard links, the footer. It exists so that the workshops site, the beginner's guides, and any future DSS page share one look from one place.
 
 ## Install
 
