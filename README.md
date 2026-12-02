@@ -1,7 +1,7 @@
 # dss-theme
 
-A Quarto extension carrying the look of IQSS Data Science Services (Source Sans 3
-headings and navigation, Literata prose, JetBrains Mono code, the DSS wordmark, the
+A Quarto extension carrying the look of IQSS Data Science Services (Lora
+headings, Source Sans 3 prose and navigation, JetBrains Mono code, the DSS wordmark, the
 standard navbar links and footer with the IQSS logo and the licenses (MIT for code, CC BY 4.0 for content), a Light / Dark / System
 switch, and callouts, images, figures, and code output that hold in both
 modes), so that the
